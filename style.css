@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 400px;
+}
+
+.note-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background: transparent;
+}
+
+.note-header img {
+    width: 60px;
+    height: auto;
+}
+
+.note-header h1 {
+    font-size: 30px;
+}
+
+#note-input {
+    width: 100%;
+    height: 100px;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#add-btn {
+    width: 105%;
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.note {
+    background: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-left: 4px solid #333;
+    position: relative;
+}
+
+.delete-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+    color: red;
+}
